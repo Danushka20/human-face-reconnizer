@@ -1,0 +1,10 @@
+flask
+opencv-python
+pyttsx3
+SpeechRecognition
+pyautogui
+numpy
+# face_recognition and pyaudio require C++ Build Tools on Windows
+# Install them manually or use the fallbacks I added!
+# face_recognition
+# pyaudio
